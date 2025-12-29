@@ -1,4 +1,6 @@
-import 'package:flight_booking_app/core/widgets/onboarding_screen_widget.dart';
+import 'package:flight_booking_app/core/helpers/extantion.dart';
+import 'package:flight_booking_app/core/routing/routes.dart';
+import 'package:flight_booking_app/features/onboarding/widgets/onboarding_screen_widget.dart';
 import 'package:flutter/material.dart';
 
 class OnBoardingScreen extends StatefulWidget {
@@ -20,7 +22,7 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
         curve: Curves.ease,
       );
     } else {
-      Navigator.pushReplacementNamed(context, '/home');
+     context.pushReplacementNamed(Routes.logInScreen);
     }
   }
 

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primary = Color(0xFFA0025C);
   static const Color lightBlue = Color(0xFFF4F8FF);
   static const Color darkBlue = Color(0xFF242424);
   static const Color gray = Color(0xFF757575);
@@ -10,7 +9,7 @@ class AppColors {
   static const Color moreLightGray = Color(0xFFFDFDFF);
   static const Color moreLighterGray = Color(0xFFF5F5F5);
   // Brand
-
+  static const Color primary = Color(0xFFA0025C);
   static const Color secondary = Color(0xFF6366F1);
   static const Color accent = Color(0xFF22D3EE);
 
@@ -22,14 +21,14 @@ class AppColors {
   static const Color disabled = Color(0xFF9CA3AF);
 
   // Backgrounds
-  static const Color background = Color(0xFFF9FAFB);
+  static const Color background = Color(0xFFFFFFFF);
   static const Color surface = Color(0xFFFFFFFF);
   static const Color card = Color(0xFFFFFFFF);
   static const Color overlay = Color(0x80000000);
 
   // Text
   static const Color textPrimary = Color(0xFF111827);
-  static const Color textSecondary = Color(0xFF6B7280);
+  static const Color textSecondary = Color(0xFF9AA0AC);
   static const Color textHint = Color(0xFF9CA3AF);
   static const Color textDisabled = Color(0xFFD1D5DB);
   static const Color textInverse = Color(0xFFFFFFFF);
@@ -38,6 +37,5 @@ class AppColors {
   static const Color border = Color(0xFFE5E7EB);
   static const Color divider = Color(0xFFE5E7EB);
   static const Color focus = Color(0xFF3B82F6);
-  static const Color hover = Color(0xFFEEF2FF);
   static const Color pressed = Color(0xFF1D4ED8);
 }

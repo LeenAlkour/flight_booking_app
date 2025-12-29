@@ -28,6 +28,6 @@ class AppTextStyles {
 
   static TextStyle font13SemiBold({Color color = AppColors.surface}) =>
       custom(fontSize: 13, fontWeight: FontWeightHelper.semiBold, color: color);
-  static TextStyle font13Regular({Color color = AppColors.surface}) =>
+  static TextStyle font13Regular( {Color color = AppColors.surface}) =>
       custom(fontSize: 13, fontWeight: FontWeightHelper.regular, color: color);
 }
